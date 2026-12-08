@@ -11,6 +11,6 @@
  *          It reads the current name from this line and replaces it everywhere.
  */
 window.SITE = {
-  name: "Never Miss",
+  name: "Tillseen",
   playUrl: ""
 };

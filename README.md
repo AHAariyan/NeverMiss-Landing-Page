@@ -1,6 +1,6 @@
-# Never Miss · landing page
+# Tillseen · landing page
 
-Static landing page for the Never Miss Android app (`com.matrabhed.nevermiss`), served by GitHub Pages:
+Static landing page for the Tillseen Android app (`com.matrabhed.nevermiss`), served by GitHub Pages:
 **https://ahaariyan.github.io/NeverMiss-Landing-Page/**
 
 Plain HTML/CSS, no build step. Fonts (Bricolage Grotesque, Plus Jakarta Sans, OFL) are self-hosted in `assets/fonts`.
